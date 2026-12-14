@@ -1,0 +1,350 @@
+{
+  "version": 1,
+  "generated": "2026-12-14T23:06:08+00:00",
+  "presets": {
+    "3": {
+      "author": "Blapples",
+      "updated": "2026-10-06T21:09:16+08:00"
+    },
+    "Alita": {
+      "author": "pctrade",
+      "updated": "2026-10-31T08:19:44Z"
+    },
+    "Angel": {
+      "author": "Asia4046",
+      "updated": "2026-10-07T22:56:19+05:30"
+    },
+    "Aston_Martin": {
+      "author": "pctrade",
+      "updated": "2026-10-11T03:16:01Z"
+    },
+    "Astronaut": {
+      "author": "pctrade",
+      "updated": "2026-10-08T23:39:23Z"
+    },
+    "Asuka_V2": {
+      "author": "Asia4046",
+      "updated": "2026-10-11T12:38:27Z"
+    },
+    "BMW_ARTS": {
+      "author": "GODDark10251",
+      "updated": "2026-12-07T21:04:23Z"
+    },
+    "Backrooms_Teto": {
+      "author": "LevaxGit",
+      "updated": "2026-10-13T22:48:20-05:00"
+    },
+    "Better_Glass": {
+      "author": "Fathurrahman-R",
+      "updated": "2026-11-04T14:06:29-05:00"
+    },
+    "Black": {
+      "author": "pctrade",
+      "updated": "2026-10-12T23:28:40Z"
+    },
+    "Caelestia-Evangelion": {
+      "author": "wafi-ai",
+      "updated": "2026-11-23T15:48:01Z"
+    },
+    "Catppuccin": {
+      "author": "pctrade",
+      "updated": "2026-10-11T12:14:18Z"
+    },
+    "Cealetia-Replica": {
+      "author": "LevaxGit",
+      "updated": "2026-10-23T10:06:46Z"
+    },
+    "Chainsaw_VS_Katana": {
+      "author": "Krazy303",
+      "updated": "2026-10-21T12:28:01-05:00"
+    },
+    "Chips": {
+      "author": "pctrade",
+      "updated": "2026-10-08T11:55:42Z"
+    },
+    "Cosmic_Mirror": {
+      "author": "pctrade",
+      "updated": "2026-10-06T05:18:20-05:00"
+    },
+    "Cosmonote_Lucy": {
+      "author": "zazuuuuuuuuu",
+      "updated": "2026-11-04T14:06:49-05:00"
+    },
+    "Dewdrop": {
+      "author": "pctrade",
+      "updated": "2026-10-06T09:17:08Z"
+    },
+    "Dracula": {
+      "author": "pctrade",
+      "updated": "2026-10-11T18:45:48Z"
+    },
+    "Elyms": {
+      "author": "Taerutawnoi",
+      "updated": "2026-11-19T00:57:39Z"
+    },
+    "Emerald_Emilia": {
+      "author": "QuiteAFancyEmerald",
+      "updated": "2026-11-08T01:51:17-05:00"
+    },
+    "Emerald_Emilia_v3": {
+      "author": "QuiteAFancyEmerald",
+      "updated": "2026-11-27T01:59:54-05:00"
+    },
+    "End4_default": {
+      "author": "pctrade",
+      "updated": "2026-10-09T00:25:59Z"
+    },
+    "Endfield": {
+      "author": "Asia4046",
+      "updated": "2026-11-04T15:48:39Z"
+    },
+    "Everforest": {
+      "author": "pctrade",
+      "updated": "2026-10-11T12:40:18Z"
+    },
+    "Ferrari": {
+      "author": "pctrade",
+      "updated": "2026-10-11T02:47:38Z"
+    },
+    "Forest": {
+      "author": "pctrade",
+      "updated": "2026-10-30T06:44:51Z"
+    },
+    "Frosty": {
+      "author": "pctrade",
+      "updated": "2026-10-24T06:47:52Z"
+    },
+    "Glassy_2": {
+      "author": "pctrade",
+      "updated": "2026-10-19T22:01:24Z"
+    },
+    "Gnome": {
+      "author": "pctrade",
+      "updated": "2026-10-31T08:53:42Z"
+    },
+    "Goku_setup": {
+      "author": "DarshilNaliyapara",
+      "updated": "2026-10-17T07:37:31-05:00"
+    },
+    "Grass": {
+      "author": "Asia4046",
+      "updated": "2026-10-08T16:37:54Z"
+    },
+    "Gruvbox": {
+      "author": "Asia4046",
+      "updated": "2026-10-08T21:16:16Z"
+    },
+    "Haimiya-Senpai": {
+      "author": "LevaxGit",
+      "updated": "2026-10-09T04:49:42-05:00"
+    },
+    "Hu_Tao": {
+      "author": "Taerutawnoi",
+      "updated": "2026-10-17T00:09:32-05:00"
+    },
+    "InkGirl": {
+      "author": "Devhome2010",
+      "updated": "2026-10-13T12:03:54-05:00"
+    },
+    "King_Baldwin_IV": {
+      "author": "Arnav-Saraf-Official",
+      "updated": "2026-12-04T16:28:12Z"
+    },
+    "Lain_catppuccin": {
+      "author": "TheOnlyDuckxx",
+      "updated": "2026-10-30T18:02:01Z"
+    },
+    "Leafs": {
+      "author": "pctrade",
+      "updated": "2026-10-30T06:04:39Z"
+    },
+    "Liquid_Glass_Minimal": {
+      "author": "LevaxGit",
+      "updated": "2026-11-13T15:15:12Z"
+    },
+    "Lone_Wolf": {
+      "author": "ABRDXD",
+      "updated": "2026-10-24T18:56:01Z"
+    },
+    "Lucy": {
+      "author": "tfhgzeo",
+      "updated": "2026-10-11T21:59:34-05:00"
+    },
+    "M3_Zero": {
+      "author": "Zerodayu",
+      "updated": "2026-10-27T07:49:13Z"
+    },
+    "Marin": {
+      "author": "pctrade",
+      "updated": "2026-10-29T10:17:04Z"
+    },
+    "Minimal_For_Laptops": {
+      "author": "LevaxGit",
+      "updated": "2026-10-21T09:28:41Z"
+    },
+    "Mountain": {
+      "author": "pctrade",
+      "updated": "2026-10-20T07:22:42Z"
+    },
+    "OneDark": {
+      "author": "pctrade",
+      "updated": "2026-10-29T13:15:58Z"
+    },
+    "Outline": {
+      "author": "pctrade",
+      "updated": "2026-10-31T20:58:36Z"
+    },
+    "Persona_3_Reload": {
+      "author": "OtavioNotFound",
+      "updated": "2026-10-24T19:37:13-05:00"
+    },
+    "Persona_4_naoto": {
+      "author": "fkhryzZz",
+      "updated": "2026-12-04T16:29:16Z"
+    },
+    "Petrichor": {
+      "author": "pctrade",
+      "updated": "2026-10-14T21:50:13Z"
+    },
+    "Pirates": {
+      "author": "pctrade",
+      "updated": "2026-10-14T08:27:57Z"
+    },
+    "Pray": {
+      "author": "valodya14",
+      "updated": "2026-10-24T21:23:40Z"
+    },
+    "Puppy_Duo": {
+      "author": "Devhome2010",
+      "updated": "2026-10-13T12:12:24-05:00"
+    },
+    "Qingxiao": {
+      "author": "Asia4046",
+      "updated": "2026-10-09T14:04:46Z"
+    },
+    "Rails": {
+      "author": "pctrade",
+      "updated": "2026-10-18T02:45:32Z"
+    },
+    "Rei_Light": {
+      "author": "TheOnlyDuckxx",
+      "updated": "2026-11-01T14:38:45-05:00"
+    },
+    "Rosepine": {
+      "author": "pctrade",
+      "updated": "2026-10-11T05:17:30Z"
+    },
+    "Ryuko": {
+      "author": "Krazy303",
+      "updated": "2026-11-25T12:26:48-05:00"
+    },
+    "START_LINE": {
+      "author": "Sweebs02",
+      "updated": "2026-10-06T19:06:10+08:00"
+    },
+    "Samurai_Pink": {
+      "author": "Asia4046",
+      "updated": "2026-10-14T11:35:56Z"
+    },
+    "Simple": {
+      "author": "pctrade",
+      "updated": "2026-10-04T06:58:34-05:00"
+    },
+    "The_1975": {
+      "author": "SaqinNoor",
+      "updated": "2026-11-21T00:15:58Z"
+    },
+    "The_Dark_Knight": {
+      "author": "pctrade",
+      "updated": "2026-10-08T14:46:35Z"
+    },
+    "Tokyo_Night": {
+      "author": "pctrade",
+      "updated": "2026-10-09T02:31:15Z"
+    },
+    "Trilune_Godess": {
+      "author": "Devhome2010",
+      "updated": "2026-10-13T12:11:23-05:00"
+    },
+    "Vertigo": {
+      "author": "pctrade",
+      "updated": "2026-11-01T03:34:56Z"
+    },
+    "Vince": {
+      "author": "W1ct0r2010",
+      "updated": "2026-10-17T18:45:10Z"
+    },
+    "Vodyanitsa": {
+      "author": "Taerutawnoi",
+      "updated": "2026-10-16T13:11:31-05:00"
+    },
+    "asa_mitaka": {
+      "author": "zazuuuuuuuuu",
+      "updated": "2026-11-03T18:30:24-05:00"
+    },
+    "brown": {
+      "author": "frankerlino",
+      "updated": "2026-10-08T19:31:19-05:00"
+    },
+    "cloud": {
+      "author": "Jasiolib",
+      "updated": "2026-10-10T09:47:52-05:00"
+    },
+    "flashbang": {
+      "author": "gushekkk",
+      "updated": "2026-10-06T17:13:58+05:00"
+    },
+    "gray-arima": {
+      "author": "takagii-cloud",
+      "updated": "2026-11-04T14:04:52-05:00"
+    },
+    "green_too": {
+      "author": "Blapples",
+      "updated": "2026-10-06T15:46:51+08:00"
+    },
+    "kurisu": {
+      "author": "verozroke",
+      "updated": "2026-10-14T16:04:43-05:00"
+    },
+    "lone_mountain": {
+      "author": "gushekkk",
+      "updated": "2026-12-07T05:49:30Z"
+    },
+    "minimal": {
+      "author": "sharknado55",
+      "updated": "2026-10-06T16:04:56+05:00"
+    },
+    "nord": {
+      "author": "Asia4046",
+      "updated": "2026-10-09T18:46:18Z"
+    },
+    "porter-smile": {
+      "author": "jan-pona-tu",
+      "updated": "2026-11-21T10:34:46Z"
+    },
+    "sakura": {
+      "author": "Asia4046",
+      "updated": "2026-10-08T21:04:37+05:30"
+    },
+    "sakura-sunset": {
+      "author": "Aashman16wi",
+      "updated": "2026-10-21T10:15:23-05:00"
+    },
+    "sewerslvt": {
+      "author": "zazuuuuuuuuu",
+      "updated": "2026-11-10T10:06:06Z"
+    },
+    "shadcn": {
+      "author": "sharknado55",
+      "updated": "2026-10-07T17:11:47+05:00"
+    },
+    "speed_V3": {
+      "author": "la2y-Bot",
+      "updated": "2026-10-25T17:35:47Z"
+    },
+    "w1tness": {
+      "author": "Sahidboyy",
+      "updated": "2026-10-11T13:53:07-05:00"
+    }
+  }
+}
